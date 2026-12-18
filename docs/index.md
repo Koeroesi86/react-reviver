@@ -31,13 +31,14 @@ export const layout: RevivableComponent = {
   ]
 };
 
-if (window && document.getElementById("root")) {
-  ReactDOM.render(
+const rootElement = document.getElementById("root");
+
+if (window && rootElement) {
+  createRoot(rootElement).render(
     <ReviverProvider components={components}>
       Example:
       <ReviverLayout data={layout} />
-    </ReviverProvider>,
-    document.getElementById("root")
+    </ReviverProvider>
   );
 }
 {% endhighlight %}
