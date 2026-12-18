@@ -4,6 +4,7 @@ module.exports = {
     {
       filePath: "./src/index.tsx",
       outFile: "./dist/index.d.ts",
+      output: { exportReferencedTypes: true },
     }
   ]
 };
